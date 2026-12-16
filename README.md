@@ -18,7 +18,7 @@ This repository contains executed Google Colab notebooks covering core prerequis
 | 10 | Probability Fundamentals     | [`10_probability_fundamentals.ipynb`](notebooks/10_probability_fundamentals.ipynb)   | https://youtu.be/7L8GBfVCSQA |
 | 11 | Statistics Deep Learning     | [`11_stats_dl.ipynb`](notebooks/11_stats_dl.ipynb)                                   | https://youtu.be/Jhh_e4j0KGU |
 | 12 | Probability Foundations      | [`12_probability_foundations.ipynb`](notebooks/12_probability_foundations.ipynb)     | https://youtu.be/D4YgRQptuP0 |
-| 13 | Calculus Intro               | [`13_calculus_intro.ipynb`](notebooks/13_calculus_intro.ipynb)                       | [YouTube](YOUTUBE_URL_13) |
+| 13 | Calculus Intro               | [`13_calculus_intro.ipynb`](notebooks/13_calculus_intro.ipynb)                       | https://youtu.be/xqlgAmtLGwQ |
 | 14 | Calculus Deep Learning       | [`14_calculus_dl.ipynb`](notebooks/14_calculus_dl.ipynb)                             | https://youtu.be/ofuvZ6lY7sY |
 | 15 | Calculus Foundations         | [`15_calculus_foundations.ipynb`](notebooks/15_calculus_foundations.ipynb)           | https://youtu.be/q_N9USfB8kw |
 | 16 | Learning Foundations         | [`16_learning_foundations.ipynb`](notebooks/16_learning_foundations.ipynb)           | https://youtu.be/89rjjEhJY28 |
