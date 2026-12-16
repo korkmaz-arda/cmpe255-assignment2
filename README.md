@@ -21,4 +21,4 @@ This repository contains executed Google Colab notebooks covering core prerequis
 | 13 | Calculus Intro               | [`13_calculus_intro.ipynb`](notebooks/13_calculus_intro.ipynb)                       | [YouTube](YOUTUBE_URL_13) |
 | 14 | Calculus Deep Learning       | [`14_calculus_dl.ipynb`](notebooks/14_calculus_dl.ipynb)                             | https://youtu.be/ofuvZ6lY7sY |
 | 15 | Calculus Foundations         | [`15_calculus_foundations.ipynb`](notebooks/15_calculus_foundations.ipynb)           | https://youtu.be/q_N9USfB8kw |
-| 16 | Learning Foundations         | [`16_learning_foundations.ipynb`](notebooks/16_learning_foundations.ipynb)           | [YouTube](YOUTUBE_URL_16) |
+| 16 | Learning Foundations         | [`16_learning_foundations.ipynb`](notebooks/16_learning_foundations.ipynb)           | https://youtu.be/89rjjEhJY28 |
