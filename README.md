@@ -12,7 +12,7 @@ This repository contains executed Google Colab notebooks covering core prerequis
 | 4  | Matplotlib                   | [`4_matplotlib.ipynb`](notebooks/4_matplotlib.ipynb)                                 | [YouTube](YOUTUBE_URL_04) |
 | 5  | Linear Algebra Intro         | [`5_linear_algebra_intro.ipynb`](notebooks/5_linear_algebra_intro.ipynb)             | [YouTube](YOUTUBE_URL_05) |
 | 6  | Linear Algebra Deep Learning | [`6_linear_algebra_dl.ipynb`](notebooks/6_linear_algebra_dl.ipynb)                   | https://youtu.be/Fm4V1hWjwdc |
-| 7  | Linear Algebra Foundations   | [`7_linear_algebra_foundations.ipynb`](notebooks/7_linear_algebra_foundations.ipynb) | [YouTube](YOUTUBE_URL_07) |
+| 7  | Linear Algebra Foundations   | [`7_linear_algebra_foundations.ipynb`](notebooks/7_linear_algebra_foundations.ipynb) | https://youtu.be/L1lM_rKCd-c |
 | 8  | Probability Intro            | [`8_probability_intro.ipynb`](notebooks/8_probability_intro.ipynb)                   | [YouTube](YOUTUBE_URL_08) |
 | 9  | Statistics Intro             | [`9_stats_intro.ipynb`](notebooks/9_stats_intro.ipynb)                               | [YouTube](YOUTUBE_URL_09) |
 | 10 | Probability Fundamentals     | [`10_probability_fundamentals.ipynb`](notebooks/10_probability_fundamentals.ipynb)   | https://youtu.be/7L8GBfVCSQA |
