@@ -9,7 +9,7 @@ This repository contains executed Google Colab notebooks covering core prerequis
 | 1  | Python                       | [`1_python.ipynb`](notebooks/1_python.ipynb)                                         | https://youtu.be/0H15_27gHoM |
 | 2  | NumPy                        | [`2_numpy.ipynb`](notebooks/2_numpy.ipynb)                                           | https://youtu.be/y7E1Uo9JG8o |
 | 3  | Pandas                       | [`3_pandas.ipynb`](notebooks/3_pandas.ipynb)                                         | [YouTube](YOUTUBE_URL_03) |
-| 4  | Matplotlib                   | [`4_matplotlib.ipynb`](notebooks/4_matplotlib.ipynb)                                 | [YouTube](YOUTUBE_URL_04) |
+| 4  | Matplotlib                   | [`4_matplotlib.ipynb`](notebooks/4_matplotlib.ipynb)                                 | https://youtu.be/yuAOkpq36xc |
 | 5  | Linear Algebra Intro         | [`5_linear_algebra_intro.ipynb`](notebooks/5_linear_algebra_intro.ipynb)             | https://youtu.be/1Hppz6fYQFE |
 | 6  | Linear Algebra Deep Learning | [`6_linear_algebra_dl.ipynb`](notebooks/6_linear_algebra_dl.ipynb)                   | https://youtu.be/Fm4V1hWjwdc |
 | 7  | Linear Algebra Foundations   | [`7_linear_algebra_foundations.ipynb`](notebooks/7_linear_algebra_foundations.ipynb) | https://youtu.be/u_lNBV55n1A |
